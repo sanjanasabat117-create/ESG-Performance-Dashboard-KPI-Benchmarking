@@ -1,0 +1,200 @@
+# Nestlé ESG Performance Analysis (2018–2025)
+**Analyst:** Sanjana Sabat  
+**Email:** sanjanasabat117@gmail.com  
+**Data Source:** FMGC Sustainability Report 2025 – Appendix 4: ESG Key Performance Indicators  
+**Frameworks Applied:** GRI Standards | SASB (FB-PF) | SBTi | GHG Protocol | TCFD | TNFD  
+**Date:** July 2025
+
+---
+
+## Executive Summary
+
+This report presents an independent ESG analysis of Nestlé S.A.'s sustainability performance from 2018 (baseline year) to 2025, based exclusively on publicly disclosed data in Nestlé's Sustainability Report Appendix 4. The analysis covers six pillars: climate change and GHG emissions, energy transition, water resources, biodiversity and responsible sourcing, circular economy and packaging, and governance and business conduct.
+
+**Key Finding:** Nestlé demonstrates meaningful progress on its SBTi-aligned Net Zero roadmap, achieving a 24.5% net GHG reduction vs. its 2018 baseline. However, the agricultural supply chain — particularly animal-based commodities — remains the most significant emissions challenge, and water stress exposure in high-risk geographies requires continued attention.
+
+---
+
+## 1. Climate Change & GHG Emissions
+
+### 1.1 Overall GHG Trajectory
+
+Nestlé's total gross GHG emissions declined from 87.09 MtCO2e (2018 baseline) to 69.04 MtCO2e in 2025 — a reduction of 18.05 MtCO2e or approximately 20.7%. Net GHG emissions (accounting for removals) stood at 65.74 MtCO2e in 2025, reflecting a 24.5% net reduction vs. the 2018 baseline.
+
+| Scope | 2018 (Baseline) | 2024 | 2025 | Change vs 2018 |
+|-------|----------------|------|------|----------------|
+| Scope 1 (Direct) | 3.21 | 3.02 | 2.82 | −12.1% |
+| Scope 2 (Market-based) | 1.94 | 0.24 | 0.22 | −88.7% |
+| Scope 3 (Value Chain) | 81.94 | 68.00 | 66.01 | −19.4% |
+| **Total Gross** | **87.09** | **71.26** | **69.04** | **−20.7%** |
+
+**Analyst Note:** The dramatic Scope 2 reduction (−88.7%) is largely attributable to renewable electricity procurement. Scope 3 remains the most critical challenge, comprising 95.6% of total gross emissions in 2025.
+
+### 1.2 GHG Removals and SBTi FLAG Progress
+
+Total GHG removals grew from 0.25 MtCO2e (2022) to 3.31 MtCO2e (2025), with the majority coming from SBTi FLAG supply chain removals (3.02 MtCO2e). This represents a meaningful scale-up of nature-based solutions and regenerative agriculture. FLAG net GHG emissions declined 32.4% vs. the 2018 baseline, ahead of the non-FLAG trajectory (−17.0%).
+
+### 1.3 GHG by Commodity — Leading and Lagging Categories
+
+**Top Performers (GHG Reduction vs 2018):**
+- Cocoa: −46.5% (7.84 → 4.19 MtCO2e)
+- Fresh Milk: −37.8% (12.17 → 7.57 MtCO2e)
+- Manufacturing: −37.2% (6.12 → 3.85 MtCO2e)
+- Vegetable Fats & Oils: −36.7%
+
+**Laggard Category:**
+- Animal Fats, Meat & Byproducts: −1.0% (essentially flat at 4.74 MtCO2e vs. 4.69 baseline). This is the only category with no meaningful GHG reduction, representing a supply chain risk area requiring targeted intervention.
+
+### 1.4 Scope 3 Category Breakdown (2025)
+
+Purchased goods and services dominate Scope 3 at 51.10 MtCO2e, accounting for approximately 77% of mandatory Scope 3 emissions. Downstream transportation (7.51 MtCO2e) and end-of-life treatment (1.46 MtCO2e) are the next most material categories. All 15 GHG Protocol Scope 3 categories are now reported, reflecting improved disclosure maturity.
+
+---
+
+## 2. Energy Transition
+
+Nestlé's energy transition progress is among the strongest in its ESG portfolio:
+
+- **Renewable electricity at manufacturing sites:** 98.6% in 2025 (up from 78.4% in 2022), indicating near-complete transition
+- **Renewable share of total energy consumption:** 40.6% in 2025 (up from 30.6% in 2022)
+- **Fossil fuel share in total energy:** declined from ~69.4% (2022) to 59.4% (2025)
+- **Fleet electrification:** 60.3% of global vehicle fleet switched to lower-emission options in 2025
+
+**Key driver:** Coal consumption declined significantly — from 1,415,269 GJ (2024) to 833,152 GJ (2025), a 41% year-on-year reduction. Natural gas remains the dominant fossil fuel at 37.94 million GJ in 2025.
+
+**GRI alignment:** GRI 302-1 (Energy consumption); **SASB:** FB-PF-130a.1
+
+---
+
+## 3. Water Resources
+
+### 3.1 Water Balance
+
+| Metric | 2022 | 2023 | 2024 | 2025 |
+|--------|------|------|------|------|
+| Withdrawn (M m³) | 97.1 | 95.6 | 97.9 | 96.1 |
+| Consumed (M m³) | 43.9 | 47.2 | 45.0 | 44.7 |
+| Discharged (M m³) | 53.2 | 48.4 | 52.9 | 51.4 |
+
+Total water consumption has remained relatively stable, with slight improvements. Approximately 53.5% of total water consumption occurs in high or extremely high baseline water-stress regions — a key physical climate risk for Nestlé's operations.
+
+### 3.2 Water Stewardship Highlights
+
+- Nestlé Waters & Premium Beverages delivered 14.1 million m³ of volumetric water benefits in 2025, a 6x increase from 2.3M m³ in 2022
+- 100% of Nestlé Waters sites now have projects started to deliver water benefits (up from 67.6% in 2024)
+- 70% of withdrawn water volumes are "regenerated" through local stewardship — up from 39.8% in 2024
+- AWS-certified sites grew from 21 (2022) to 39 (2025)
+
+**GRI alignment:** GRI 303-3, 303-4, 303-5; **SASB:** FB-PF-140a.1, 140a.3
+
+---
+
+## 4. Biodiversity & Responsible Sourcing
+
+### 4.1 Deforestation-Free Supply Chains
+
+Overall deforestation-free assessment improved from 93.5% (2024) to 96.7% (2025). The most notable improvement was in **cocoa**, which jumped from 46.4% (2023) to 91.7% (2025) — a 45.3 percentage point increase, likely reflecting compliance preparation for the EU Deforestation Regulation (EUDR).
+
+| Commodity | 2023 | 2025 | Change |
+|-----------|------|------|--------|
+| Meat | 99.9% | 100.0% | +0.1pp |
+| Pulp & Paper | 98.2% | 99.4% | +1.2pp |
+| Soy | 97.9% | 97.9% | 0.0pp |
+| Sugar | 98.1% | 97.0% | −1.1pp |
+| Palm Oil | 96.0% | 96.3% | +0.3pp |
+| Coffee | 92.8% | 94.2% | +1.4pp |
+| **Cocoa** | **42.3%** | **91.7%** | **+49.4pp** |
+
+### 4.2 Responsible Sourcing Progress
+
+- Key ingredients responsibly sourced: 49.8% (2025), up from 22.0% in 2022 — strong trajectory but still below the eventual 100% target
+- Nestlé Cocoa Plan coverage: 96.2% of cocoa volumes
+- Regenerative agriculture adoption: 27.6% of ingredient volumes, tripling since 2022
+- 8.77 million trees planted under the Global Reforestation Program in 2025
+
+**GRI alignment:** GRI 308; **SASB:** FB-PF-430a.1
+
+---
+
+## 5. Circular Economy & Packaging
+
+Nestlé's packaging metrics show consistent improvement across the circular economy transition:
+
+| Metric | 2022 | 2025 | Change |
+|--------|------|------|--------|
+| Recyclable/reusable/compostable packaging | 85.8% | 89.5% | +3.7pp |
+| Recycled content in plastic packaging | 7.7% | 20.6% | +12.9pp |
+| Virgin plastic reduction vs 2018 | 10.5% | 28.0% | +17.5pp |
+| Packaging from recycled/renewable materials | 36.0% | 56.2% | +20.2pp |
+| Total plastic packaging weight (M mt) | 0.93 | 0.86 | −7.5% |
+
+Recycled content in plastic packaging nearly tripled over three years — one of the strongest improvement trajectories in Nestlé's sustainability portfolio. The shift away from laminates (17.2% → 11.6% of plastic by weight) is also notable, as laminates are typically the hardest to recycle.
+
+**GRI alignment:** GRI 301-1, 301-2, 306-2, 306-3; **SASB:** FB-PF-410a.1
+
+---
+
+## 6. Governance & Business Conduct
+
+### 6.1 Speak Up System (GRI 2-26)
+
+Nestlé's internal whistleblowing system received 3,753 reports in 2025, a 49% increase since 2022. Of these, 759 were substantiated (20.2% substantiation rate) and 3,054 were closed.
+
+**Top reported categories in 2025:**
+1. Abuse of power/bullying: 1,063 reports (241 substantiated)
+2. Unfair treatment: 734 reports
+3. Labor practice: 331 reports
+4. Harassment: 268 reports
+5. Bribery & corruption: 225 reports (31 substantiated)
+
+**Analyst Note:** Rising report volumes can indicate a strengthening speak-up culture rather than worsening misconduct. However, the 49% increase in reports warrants monitoring. The bribery & corruption substantiation rate (31 out of 225 = 13.8%) is lower than the overall rate, suggesting reporting sensitivity in this category is high.
+
+### 6.2 Political Contributions
+
+Nestlé disclosed CHF 225,000 in political contributions in Switzerland in 2025, consistent with prior years. No contributions were reported in other jurisdictions.
+
+---
+
+## 7. Materiality Assessment Summary
+
+Based on this KPI analysis, the following topics represent the highest ESG materiality for Nestlé:
+
+| Pillar | Material Topic | Risk Level |
+|--------|---------------|------------|
+| Climate | Scope 3 agricultural emissions | HIGH |
+| Climate | Animal-based commodity GHG stagnation | HIGH |
+| Water | Operations in water-stressed regions | HIGH |
+| Biodiversity | EUDR compliance — cocoa, soy | MEDIUM-HIGH |
+| Sourcing | Responsible sourcing gap (50.2% not yet certified) | MEDIUM |
+| Governance | Rising misconduct reports — abuse of power | MEDIUM |
+| Packaging | Recycled content target acceleration | MEDIUM |
+
+---
+
+## 8. Framework Alignment Summary
+
+| Framework | Coverage in This Analysis |
+|-----------|--------------------------|
+| GRI Standards | GRI 302, 303, 305, 306, 301, 404, 415 |
+| SASB (FB-PF) | FB-PF-130a.1, 140a.1, 140a.3, 410a.1, 430a.1 |
+| SBTi | FLAG and non-FLAG trajectories; Net Zero pathway |
+| GHG Protocol | All 15 Scope 3 categories; Scope 1 & 2 market/location-based |
+| TCFD | Physical and transition climate risk (water stress, energy) |
+| TNFD | Biodiversity-sensitive site disclosure |
+| BRSR Core | Equivalent indicators mapped |
+
+---
+
+## 9. Methodology & Data Quality Notes
+
+- **Data source:** All KPIs sourced from Nestlé's publicly available 2025 Sustainability Report, Appendix 4
+- **Baseline year:** 2018 for all GHG and most environmental metrics
+- **Data gaps:** Several indicators lack 2022–2023 values; these are noted as blank in the dataset
+- **Self-reported data:** Nestlé's disclosures are subject to limited third-party assurance; this analysis does not independently verify reported figures
+- **Tools used:** Python (Pandas, Matplotlib, Seaborn), Jupyter Notebook, CSV
+- **No proprietary or non-public data was used in this analysis**
+
+---
+
+*Analyst: Sanjana Sabat | sanjanasabat117@gmail.com | GitHub: sanjanasabat117-create*  
+*This is an independent academic portfolio project. Not affiliated with Nestlé S.A.*
