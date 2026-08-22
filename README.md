@@ -1,4 +1,4 @@
-# 🌿 Nestlé ESG Performance Analysis (2018–2025)
+# 🌿 FMGC  ESG Performance Analysis (2018–2025)
 
 > An independent ESG analysis of Nestlé S.A.'s sustainability KPIs across climate, water, biodiversity, packaging, and governance — built as a portfolio project using publicly disclosed corporate data.
 
