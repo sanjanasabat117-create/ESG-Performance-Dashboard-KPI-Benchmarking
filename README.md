@@ -2,9 +2,9 @@
 
 > An independent ESG analysis of Nestlé S.A.'s sustainability KPIs across climate, water, biodiversity, packaging, and governance — built as a portfolio project using publicly disclosed corporate data.
 
-**Analyst:** Sanjana Sabat | sanjanasabat078@gmail.com  
+**Analyst:** Sanjana Sabat | sanjanasabat117@gmail.com  
 **Frameworks:** GRI | SASB (FB-PF) | SBTi | GHG Protocol | TCFD | TNFD  
-**Data Source:** Nestlé Sustainability Report 2025 – Appendix 4 (Public Disclosure)  
+**Data Source:** FMGC Sustainability Report 2025 – Appendix 4 (Public Disclosure)  
 **Tools:** Python · Pandas · Matplotlib · Seaborn · Jupyter Notebook
 
 ---
@@ -12,13 +12,13 @@
 ## 📁 Project Structure
 
 ```
-nestle_esg_project/
+FMGC esg_project/
 ├── data/
 │   └── nestle_esg_kpis.csv          # Structured KPI dataset (80+ indicators, 2018–2025)
 ├── notebooks/
-│   └── nestle_esg_analysis.ipynb    # Full analysis notebook (14 sections)
+│   └── FMGC _esg_analysis.ipynb    # Full analysis notebook (14 sections)
 ├── reports/
-│   └── nestle_esg_report_2025.md    # Written analysis report
+│   └── FMGC _esg_report_2025.md    # Written analysis report
 ├── visualizations/
 │   ├── 01_ghg_trend.png             # Scope 1/2/3 GHG trajectory
 │   ├── 02_ghg_by_commodity.png      # Commodity-level GHG reduction waterfall
